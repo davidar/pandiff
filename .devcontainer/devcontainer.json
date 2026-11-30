@@ -10,7 +10,7 @@
 			"preserve_apt_list": true,
 			"packages": "texlive-latex-extra, texlive-luatex"
 		},
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"nodeGypDependencies": true,
 			"installYarnUsingApt": true,
 			"version": "lts",
